@@ -19,7 +19,7 @@ It is built around one principle: **find different reasons for an audience to ca
 - [Usage](#usage)
 - [Output Structure](#output-structure)
 - [Folder Structure](#folder-structure)
-- [Scope, Safeguards & Important Notes](#Scope, Safeguards & Important Notes)
+- - [Scope, Safeguards & Important Notes](#scope-safeguards-important-notes)
 - [Contributing](#contributing)
 - [License](#license)
 
