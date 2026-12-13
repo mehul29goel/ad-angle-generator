@@ -6,7 +6,7 @@ Ad Angle Generator turns product briefs, audience profiles, customer feedback an
 
 It is built around one principle: **find different reasons for an audience to care, not different ways to say the same thing.**
 
-Current version: **2.2**.
+**Current version: 1.0.0 — First public release.**
 
 ---
 
@@ -14,7 +14,7 @@ Current version: **2.2**.
 
 - [What It Does](#what-it-does)
 - [What It Will Not Do](#what-it-will-not-do)
-- [What's New in 2.2](#whats-new-in-22)
+- [What's Included in 1.0.0](#whats-included-in-100)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Output Structure](#output-structure)
@@ -56,17 +56,17 @@ If a claim would strengthen an angle but has not been supplied, the Skill flags 
 
 See [references/evidence-policy.md](references/evidence-policy.md) for the full policy.
 
-## What's New in 2.2
+## What's Included in 1.0.0
 
-Version 2.2 keeps the 2.0 architecture: the 10 angle categories, the 7 differentiation dimensions, the 3 differentiation classifications, the 3 evidence labels and the 8-part output.
+Version 1.0.0 is the first public release of Ad Angle Generator.
 
-Release history: version 2.1 was an internal development version and was not released on its own. Its changes, with later corrections, are part of 2.2. The list below therefore compares 2.2 with 2.0. It changes six things:
+It includes the complete advertising strategy workflow:
 
 1. **Evidence gate.** Every candidate is checked before scoring. Angles that fail are held, with no score, including angles that imply the product suits different users when no specification shows it. An evidence-safe revision gets its own ID and is shown against the original.
 2. **Scoring anchors.** All five criteria have low, medium and high anchors and fixed points within each band, so no point is chosen by feel. Evidence availability and creative testing potential are scored independently, and consistency rules stop scores overriding evidence restrictions.
-3. **Testing methodology.** Each test now has a conversion floor (stated as an assumption), a budget sufficiency check, a minimum duration, a stop point that you agree before launch, decision rules and an inconclusive outcome. No statistical confidence, sample size or stop point is invented, and no angle is marked "Test now" while the budget cannot be assessed.
+3. **Testing methodology.** Each test has a conversion floor (stated as an assumption), a budget sufficiency check, a minimum duration, a stop point that you agree before launch, decision rules and an inconclusive outcome. No statistical confidence, sample size or stop point is invented, and no angle is marked "Test now" while the budget cannot be assessed.
 4. **Output compression.** Each piece of information has one primary location, and other sections refer to it by angle ID, test number or checklist row.
-5. **Recommendation logic.** The gate runs before ranking. Interest and Objection angles are ranked separately, and every angle gets a decision and a reason.
+5. **Recommendation logic.** The evidence gate runs before ranking. Interest and Objection angles are ranked separately, and every angle gets a decision and a reason.
 6. **Existing-ad controls.** A headline or copy line alone does not make an existing ad a valid test control. Before an existing ad is used as a control, the Skill checks that the actual creative is available and that its format, audience, offer, placement and other conditions are comparable. Otherwise it is marked as an unverified comparison candidate, with the information still needed, and the Skill recommends obtaining the creative or testing the new angles against one another.
 
 ---
@@ -80,19 +80,23 @@ The Skill is distributed in two forms. They contain the same files, arranged dif
 
 ### Source repository structure
 
-The repository is a folder named after the Skill, `ad-angle-generator`, with `SKILL.md` directly inside it (see [Folder Structure](#folder-structure)). Download it, either with Git:
+The repository is a folder named after the Skill, `ad-angle-generator`, with `SKILL.md` directly inside it (see [Folder Structure](#folder-structure)).
+
+Download it, either with Git:
 
 ```bash
 git clone https://github.com/<owner>/ad-angle-generator.git
 ```
 
-or as a ZIP from the repository page (**Code → Download ZIP**). Replace `<owner>` with the account or organisation that hosts the repository. A ZIP downloaded from GitHub is a copy of the source. It is not the `.skill` installation package.
+or as a ZIP from the repository page (**Code → Download ZIP**). Replace `<owner>` with the account or organisation that hosts the repository.
+
+A ZIP downloaded from GitHub is a copy of the source. It is not the `.skill` installation package.
 
 ### The `.skill` installation package
 
 `ad-angle-generator.skill` is a ZIP archive with `SKILL.md` at its root. There is no parent folder inside it:
 
-```
+```text
 ad-angle-generator.skill
 ├── SKILL.md
 ├── README.md
@@ -105,7 +109,9 @@ ad-angle-generator.skill
     └── sample-output.md
 ```
 
-To build it from the source, zip the contents of the `ad-angle-generator` folder, not the folder itself. Then name the archive `ad-angle-generator.skill`. Open the archive to check it: `SKILL.md` must appear at the top level, not inside a folder.
+To build it from the source, zip the contents of the `ad-angle-generator` folder, not the folder itself. Then name the archive `ad-angle-generator.skill`.
+
+Open the archive to check it: `SKILL.md` must appear at the top level, not inside a folder.
 
 ### Claude apps (Claude.ai and desktop)
 
@@ -144,7 +150,11 @@ The result should be `.claude/skills/ad-angle-generator/SKILL.md`. Start a new C
 
 ### Checking that it works
 
-Ask Claude something the Skill is designed for, for example: *"Use the Ad Angle Generator skill to develop advertising angles for this product brief."* Claude should load the Skill and follow its output structure.
+Ask Claude something the Skill is designed for, for example:
+
+*"Use the Ad Angle Generator skill to develop advertising angles for this product brief."*
+
+Claude should load the Skill and follow its output structure.
 
 ---
 
@@ -247,7 +257,7 @@ Overall angle score: 80–100 Strong, 65–79 Promising, 50–64 Moderate, below
 
 This is the layout of the source repository. The `.skill` installation package contains the same files, with no parent folder (see [Installation](#installation)).
 
-```
+```text
 ad-angle-generator/
 ├── SKILL.md                          Skill instructions and metadata (loaded by Claude)
 ├── README.md                         This file
