@@ -19,7 +19,7 @@ It is built around one principle: **find different reasons for an audience to ca
 - [Usage](#usage)
 - [Output Structure](#output-structure)
 - [Folder Structure](#folder-structure)
-- [Limitations](#limitations)
+- [Scope, Safeguards & Important Notes](#Scope, Safeguards & Important Notes)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -274,7 +274,7 @@ ad-angle-generator/
 
 ---
 
-## Limitations
+## Scope, Safeguards & Important Notes
 
 - **Not performance-tested.** The Skill has not been independently tested for advertising performance. Its scores and recommendations are structured strategic judgements, not forecasts. Validate angles through your own creative testing.
 - **Test thresholds are planning conventions.** The default floor of 50 conversions per variant and the 7-day minimum duration are common practitioner conventions, not statistical guarantees. They detect only large differences. For precise sample sizes, run a power calculation with your own baseline conversion rate and confidence level.
